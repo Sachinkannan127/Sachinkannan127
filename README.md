@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:a78bfa&height=220&section=header&text=Sachinkannan%20G&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20GenAI%20%26%20RAG%20%7C%20LLM%20Systems&descAlignY=58&descSize=18" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:a78bfa&height=220&section=header&text=Sachinkannan%20G&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20Engineer%20%7C%20GenAI%20%C2%B7%20RAG%20%C2%B7%20LLM%20Systems&descAlignY=58&descSize=18" width="100%" alt="Header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=AI+Engineer+%26+GenAI+Specialist;RAG+Architectures+%7C+LangGraph+%7C+MCP+Agents;Python+%7C+FastAPI+%7C+LiteLLM+%7C+Next.js" alt="Typing animation" />
 
