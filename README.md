@@ -199,7 +199,7 @@ Developed practical AI/ML solutions covering data model development, training pi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sachinkannan127&theme=discord&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
+<img src="https://github-trophy-jagratadeb.vercel.app/?username=Sachinkannan127&theme=discord&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
 </div>
 
@@ -209,7 +209,7 @@ Developed practical AI/ML solutions covering data model development, training pi
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachinkannan127&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sachinkannan127&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
